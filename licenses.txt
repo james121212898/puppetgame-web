@@ -93,13 +93,20 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
 
-The sounds in sounds.js were mixed from these recordings on opengameart.org, plus some made in code.
-All of them are CC0 (public domain): https://creativecommons.org/publicdomain/zero/1.0/
+The effects in sounds.js are trimmed, filtered, retimed and layered from these CC0 recordings.
+CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
 
-100 CC0 SFX, by rubberduck: https://opengameart.org/content/100-cc0-sfx
-75 CC0 breaking / falling / hit sfx, by rubberduck: https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
-Thwack Sounds, by Jordan Irwin (AntumDeluge): https://opengameart.org/content/thwack-sounds
-Swishes Sound Pack, by artisticdude: https://opengameart.org/content/swishes-sound-pack
+50 RPG sound effects, by Kenney (cloth, leather, footsteps and page flips)
+https://opengameart.org/content/50-rpg-sound-effects
+
+Footsteps Leather, Cloth, Armor, by HaelDB (cloth and leather steps)
+https://opengameart.org/content/footsteps-leather-cloth-armor
+
+100 CC0 SFX #2, by rubberduck (air, wet footsteps, lock, machines and thunder)
+https://opengameart.org/content/100-cc0-sfx-2
+
+Swishes Sound Pack, by artisticdude (swishes)
+https://opengameart.org/content/swishes-sound-pack
 
 
 The MIT License
