@@ -96,17 +96,26 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 The effects in sounds.js are trimmed, filtered, retimed and layered from these CC0 recordings.
 CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
 
-50 RPG sound effects, by Kenney (cloth, leather, footsteps and page flips)
+37 hits/punches, by Independent.nu, submitted by qubodup (punches and body hits)
+https://opengameart.org/content/37-hitspunches
+
+Impact Sounds, by Kenney (wood, metal, plates, grass steps)
+https://kenney.nl/assets/impact-sounds
+
+50 RPG sound effects, by Kenney (cloth, leather, footsteps, coins and page flips)
 https://opengameart.org/content/50-rpg-sound-effects
 
-Footsteps Leather, Cloth, Armor, by HaelDB (cloth and leather steps)
-https://opengameart.org/content/footsteps-leather-cloth-armor
-
-100 CC0 SFX #2, by rubberduck (air, wet footsteps, lock, machines and thunder)
+100 CC0 SFX #2, by rubberduck (air, water, wood, glass, machines and thunder)
 https://opengameart.org/content/100-cc0-sfx-2
 
 Swishes Sound Pack, by artisticdude (swishes)
 https://opengameart.org/content/swishes-sound-pack
+
+Thwack Sounds, by AntumDeluge (cracks)
+https://opengameart.org/content/thwack-sounds
+
+BigSoundBank, by Joseph Sardin (ball kicks 1044, ball bounces 1045, whistle 1017, cheers 0236 and 0237, applause 0021, train 0226)
+https://bigsoundbank.com/licenses.html
 
 
 The MIT License
